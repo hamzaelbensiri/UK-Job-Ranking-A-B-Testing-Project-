@@ -141,19 +141,19 @@ Wrote 1500 records to data/raw/adzuna_software_engineer_london_YYYYMMDD.jsonl
 
 **Figures** (your RUN_IDs may differ):
 ### Salary median iqr top regions
-- ![salary median iqr top regions](reports/figures/salary_median_iqr_top_regions.png)
+![salary median iqr top regions](reports/figures/salary_median_iqr_top_regions.png)
 ### Posting age
-- ![posting age](reports/figures/posting_age_kde_annotated.png)
+![posting age](reports/figures/posting_age_kde_annotated.png)
 ### Salary  by top categories
-- ![salary violin by top categories](reports/figures/salary_violin_by_top_categories.png)
+![salary violin by top categories](reports/figures/salary_violin_by_top_categories.png)
 ### Top employers hhi
-- ![top employers hhi](reports/figures/top_employers_hhi_seaborn.png)
+![top employers hhi](reports/figures/top_employers_hhi_seaborn.png)
 ### ndcg by variant
-- ![ndcg by variant](reports/figures/offline_ndcg_by_variant.png)
+![ndcg by variant](reports/figures/offline_ndcg_by_variant.png)
 ### Weight sweep ndcg10
-- ![weight sweep ndcg10](reports/figures/weight_sweep_ndcg10_bars.png) 
+![weight sweep ndcg10](reports/figures/weight_sweep_ndcg10_bars.png) 
 ### Power curve impressions per arm
-- ![power curve impressions per arm](reports/figures/power_curve_impressions_per_arm.png)
+![power curve impressions per arm](reports/figures/power_curve_impressions_per_arm.png)
 
 **Tables**:  
 - [coverage summary CSV](reports/tables/20250909-174618_coverage_summary.csv)  
