@@ -1,0 +1,9 @@
+__pycache__/
+.env
+*.parquet
+*.feather
+*.npz
+*.yaml
+*summary.md
+.ipynb_checkpoints/
+.venv

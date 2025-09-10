@@ -1,0 +1,13 @@
+persona,alpha,beta,gamma,ndcg@10
+Grad Data Analyst — London,0.6,0.25,0.15,0.5729252533040239
+Grad Data Analyst — London,0.5,0.3,0.2,0.5729252533040239
+Grad Data Analyst — London,0.7,0.2,0.1,0.5699065827208644
+Grad Data Analyst — London,0.55,0.3,0.15,0.5699065827208644
+Mid Data Scientist — Remote UK,0.6,0.25,0.15,0.5217690345069307
+Mid Data Scientist — Remote UK,0.5,0.3,0.2,0.5217690345069307
+Mid Data Scientist — Remote UK,0.7,0.2,0.1,0.519017483811022
+Mid Data Scientist — Remote UK,0.55,0.3,0.15,0.519017483811022
+Senior Software Engineer — Manchester,0.7,0.2,0.1,0.5183638421213602
+Senior Software Engineer — Manchester,0.6,0.25,0.15,0.5176783495679971
+Senior Software Engineer — Manchester,0.55,0.3,0.15,0.5176783495679971
+Senior Software Engineer — Manchester,0.5,0.3,0.2,0.5176783495679971
